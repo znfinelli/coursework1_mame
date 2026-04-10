@@ -1,0 +1,4 @@
+Stage,Input size,Batch size,Epochs run,Best epoch,Parameters,Architecture,Augmentation,Optimizer,Scheduler,Label smoothing,Val macro-F1,Test macro-F1,Test accuracy,Balanced acc
+Underfit,160,64,12,11,60221,"channels=[16, 32, 64]; convs/block=[1, 1, 1]; BN=no; dropout=0.0; FC=[128]","No crop aug, No flip","SGD, lr=0.003, mom=0.9, wd=0.0",None,0.0,43.67,41.24,42.47,44.68
+Overfit,224,32,62,37,13614685,"channels=[64, 128, 256, 512]; convs/block=[2, 2, 2, 2]; BN=no; dropout=0.0; FC=[1024, 512]","No crop aug, No flip","SGD, lr=0.01, mom=0.9, wd=0.0","StepLR(step=30, gamma=0.1)",0.0,66.27,64.72,65.86,67.39
+Refined,224,32,60,56,3286717,"channels=[32, 64, 128, 256]; convs/block=[2, 2, 2, 2]; BN=yes; dropout=0.5; FC=[512]","RRC 0.8-1.0, HFlip 0.5, ColorJitter, RandomErasing 0.15","SGD, lr=0.01, mom=0.9, nesterov, wd=0.0001","MultiStep([30, 45], gamma=0.1)",0.0,73.11,71.93,73.56,74.05

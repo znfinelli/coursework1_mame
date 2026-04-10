@@ -1,0 +1,41 @@
+project:
+  output_root: ../runs
+
+data:
+  dataset_type: csv
+  image_root: ../data/data_256
+  train_csv: ../data/splits/train.csv
+  val_csv: ../data/splits/val.csv
+  test_csv: ../data/splits/test.csv
+  class_names: ../data/splits/class_names.txt
+  input_size: 160
+  resize_size: 192
+  train_augmentation:
+    random_resized_crop: false
+    scale: [1.0, 1.0]
+    horizontal_flip: 0.0
+    color_jitter: null
+    random_erasing_p: 0.0
+
+model:
+  name: standard_cnn
+  num_classes: 29
+  standard_cnn:
+    channels: [16, 32, 64]
+    convs_per_block: [1, 1, 1]
+    use_batch_norm: false
+    classifier_pool_size: 2
+    fc_hidden_dims: [128]
+    dropout: 0.0
+
+train:
+  epochs: 12
+  batch_size: 64
+  early_stopping_patience: 0
+  optimizer:
+    name: sgd
+    lr: 0.003
+    weight_decay: 0.0
+    momentum: 0.9
+  scheduler:
+    name: none

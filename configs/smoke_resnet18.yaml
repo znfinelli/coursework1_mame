@@ -1,0 +1,27 @@
+project:
+  output_root: ../runs
+
+data:
+  dataset_type: fake
+  num_classes: 29
+  input_size: 128
+  resize_size: 144
+  num_workers: 0
+  fake_samples:
+    train: 96
+    val: 48
+    test: 48
+
+model:
+  name: resnet18
+  num_classes: 29
+
+train:
+  epochs: 2
+  batch_size: 8
+  early_stopping_patience: 0
+  optimizer:
+    lr: 0.001
+  scheduler:
+    name: none
+

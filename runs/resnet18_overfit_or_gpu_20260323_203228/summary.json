@@ -1,0 +1,31 @@
+{
+  "config_name": "resnet18_overfit",
+  "run_dir": "C:\\Users\\onat\\Desktop\\Deep Learning\\coursework1_mame\\runs\\resnet18_overfit_or_gpu_20260323_203228",
+  "device": "cuda",
+  "best_epoch": 39,
+  "best_metric": 70.79700233174182,
+  "runtime_seconds": 5158.123010499985,
+  "runtime_hms": "01:25:58",
+  "parameters": {
+    "total": 11191389,
+    "trainable": 11191389
+  },
+  "val_metrics": {
+    "accuracy": 71.17241379310344,
+    "macro_f1": 70.79700233174182,
+    "weighted_f1": 70.7970023317418,
+    "balanced_accuracy": 71.17241379310346,
+    "loss": 1.4575387172038057,
+    "top1": 71.17241379310344,
+    "top3": 89.17241379310344
+  },
+  "test_metrics": {
+    "accuracy": 70.43494922398928,
+    "macro_f1": 68.8351663182037,
+    "weighted_f1": 70.6671698514729,
+    "balanced_accuracy": 71.66241280720386,
+    "loss": 1.5402993444300284,
+    "top1": 70.45410998275531,
+    "top3": 88.82289071980584
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "config_name": "smoke_standard",
+  "run_dir": "/Users/zoefinelli/Downloads/coursework1_mame/runs/smoke_standard_20260403_163843",
+  "device": "cpu",
+  "best_epoch": 2,
+  "best_metric": 0.19047619047619047,
+  "runtime_seconds": 2.3471417500113603,
+  "runtime_hms": "00:00:02",
+  "parameters": {
+    "total": 79197,
+    "trainable": 79197
+  },
+  "val_metrics": {
+    "accuracy": 2.083333333333333,
+    "macro_f1": 0.19047619047619047,
+    "weighted_f1": 0.1984126984126984,
+    "balanced_accuracy": 2.083333333333333,
+    "loss": 3.364191691080729,
+    "top1": 2.0833333333333335,
+    "top3": 10.416666666666666
+  },
+  "test_metrics": {
+    "accuracy": 2.083333333333333,
+    "macro_f1": 0.19047619047619047,
+    "weighted_f1": 0.1984126984126984,
+    "balanced_accuracy": 2.083333333333333,
+    "loss": 3.364191691080729,
+    "top1": 2.0833333333333335,
+    "top3": 10.416666666666666
+  }
+}

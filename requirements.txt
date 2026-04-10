@@ -1,0 +1,18 @@
+# Core dependencies for the coursework project.
+# These versions match the environment used to run the final experiments.
+#
+# Notes:
+# - If you want GPU-enabled PyTorch, install the matching CUDA wheel for your system.
+# - For CUDA 12.1, a typical install is:
+#   pip install --index-url https://download.pytorch.org/whl/cu121 torch==2.5.1 torchvision==0.20.1
+# - If you already have torch/torchvision installed, you can keep them and install the rest of this file.
+
+torch==2.5.1
+torchvision==0.20.1
+numpy==2.4.2
+pandas==3.0.1
+matplotlib==3.10.8
+scikit-learn==1.8.0
+PyYAML==6.0.3
+Pillow==12.1.1
+tqdm==4.67.3

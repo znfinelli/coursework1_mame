@@ -1,0 +1,31 @@
+{
+  "config_name": "standard_underfit",
+  "run_dir": "C:\\Users\\onat\\Desktop\\Deep Learning\\coursework1_mame\\runs\\standard_underfit_or_gpu_20260322_230219",
+  "device": "cuda",
+  "best_epoch": 11,
+  "best_metric": 43.668863201634636,
+  "runtime_seconds": 1209.7495265000034,
+  "runtime_hms": "00:20:09",
+  "parameters": {
+    "total": 60221,
+    "trainable": 60221
+  },
+  "val_metrics": {
+    "accuracy": 44.758620689655174,
+    "macro_f1": 43.668863201634636,
+    "weighted_f1": 43.66886320163462,
+    "balanced_accuracy": 44.75862068965518,
+    "loss": 1.8178383225408095,
+    "top1": 44.96551724137931,
+    "top3": 72.06896551724138
+  },
+  "test_metrics": {
+    "accuracy": 42.47301526473782,
+    "macro_f1": 41.24283142140449,
+    "weighted_f1": 42.573886373432465,
+    "balanced_accuracy": 44.676284179458136,
+    "loss": 1.871694734173122,
+    "top1": 42.45385450597177,
+    "top3": 71.33550488599349
+  }
+}

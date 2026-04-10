@@ -1,0 +1,43 @@
+project:
+  output_root: ../runs
+
+data:
+  dataset_type: csv
+  image_root: ../data/data_256
+  train_csv: ../data/splits/train.csv
+  val_csv: ../data/splits/val.csv
+  test_csv: ../data/splits/test.csv
+  class_names: ../data/splits/class_names.txt
+  input_size: 224
+  resize_size: 256
+  train_augmentation:
+    random_resized_crop: true
+    scale: [0.8, 1.0]
+    horizontal_flip: 0.5
+    color_jitter: [0.15, 0.15, 0.15, 0.02]
+    random_erasing_p: 0.1
+
+model:
+  name: resnet50
+  num_classes: 29
+  pretrained_weights_path: ../weights/resnet50_imagenet.pth
+  freeze_backbone_epochs: 5
+  fine_tune_lr: 0.0001
+  resnet:
+    dropout: 0.2
+
+train:
+  epochs: 25
+  batch_size: 16
+  early_stopping_patience: 8
+  label_smoothing: 0.1
+  optimizer:
+    name: sgd
+    lr: 0.01
+    weight_decay: 0.0001
+    momentum: 0.9
+    nesterov: true
+  scheduler:
+    name: multistep
+    milestones: [10, 18]
+    gamma: 0.1

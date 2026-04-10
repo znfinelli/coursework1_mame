@@ -1,0 +1,31 @@
+{
+  "config_name": "standard_overfit",
+  "run_dir": "C:\\Users\\onat\\Desktop\\Deep Learning\\coursework1_mame\\runs\\standard_overfit_or_gpu_20260323_164900",
+  "device": "cuda",
+  "best_epoch": 37,
+  "best_metric": 66.26606755211377,
+  "runtime_seconds": 13389.467229400005,
+  "runtime_hms": "03:43:09",
+  "parameters": {
+    "total": 13614685,
+    "trainable": 13614685
+  },
+  "val_metrics": {
+    "accuracy": 66.55172413793103,
+    "macro_f1": 66.26606755211377,
+    "weighted_f1": 66.26606755211377,
+    "balanced_accuracy": 66.55172413793103,
+    "loss": 3.0822696347072207,
+    "top1": 66.55172413793103,
+    "top3": 86.34482758620689
+  },
+  "test_metrics": {
+    "accuracy": 65.85552787890401,
+    "macro_f1": 64.71957088848409,
+    "weighted_f1": 66.21925003319747,
+    "balanced_accuracy": 67.38905149590491,
+    "loss": 3.1999907197481052,
+    "top1": 65.81720636137192,
+    "top3": 85.14402503672478
+  }
+}
